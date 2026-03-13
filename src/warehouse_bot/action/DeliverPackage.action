@@ -1,0 +1,13 @@
+string package_id
+float32 pickup_x
+float32 pickup_y
+float32 delivery_x
+float32 delivery_y
+---
+bool success
+float32 total_distance
+float32 total_time
+---
+string current_state
+float32 distance_remaining
+float32 battery_remaining

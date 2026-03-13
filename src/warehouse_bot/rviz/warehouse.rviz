@@ -1,0 +1,29 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Reference Frame: map
+      Plane Cell Count: 20
+      Cell Size: 1
+      
+    - Class: rviz_default_plugins/Marker
+      Name: Robot Markers
+      Topic: /robot_markers
+      Queue Size: 100
+      
+  Global Options:
+    Fixed Frame: map
+    
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: TopDownOrtho
+      Scale: 20
+      X: 10
+      Y: 10
